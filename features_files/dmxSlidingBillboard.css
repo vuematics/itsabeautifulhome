@@ -1,0 +1,276 @@
+/* Global billboard css */
+
+.dmxBillboard {
+	position: relative;
+	font-family: Arial;
+	font-size: 12px;
+}
+
+.dmxBillboardHeader {
+	position: relative;
+	overflow: hidden;
+}
+
+.dmxBillboardHeader h3 {
+	background-color: #09c;
+	margin: 0;
+	padding: 5px;
+	color: #fff;
+}
+
+.dmxBillboardHeader, .dmxBillboardFooter {
+	background-color: #069;
+}
+
+.dmxBillboardHeader a, .dmxBillboardFooter a {
+	display: block;
+	float: left;
+	color: #fff;
+	font-weight: bold;
+	text-decoration: none;
+	padding: 5px;
+}
+
+.dmxBillboardHeader a:hover, .dmxBillboardFooter a:hover {
+	background-color: #058;
+}
+
+.dmxBillboardHeader a.selected, .dmxBillboardFooter a.selected {
+	background-color: #036;
+}
+
+.dmxBillboardSectionNav {
+	float: left;
+}
+
+.dmxBillboardPageNav {
+	float: right;
+}
+
+.dmxBillboardView {
+	background-color: #fff;
+}
+
+.dmxBillboardView ul {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.dmxBillboardView li {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+	overflow: hidden;
+}
+
+.dmxBillboardView li.clickable {
+	cursor: pointer;
+	background-color: #def;
+}
+
+.dmxBillboardView img {
+	border: 0px none;
+}
+
+.dmxBillboard .layout-left {
+	text-align: left;
+}
+
+.dmxBillboard .layout-right {
+	text-align: right;
+}
+
+.dmxBillboard .layout-top {
+	text-align: center;
+}
+
+.dmxBillboar .layout-full {
+	text-align: left;
+}
+
+.dmxBillboard .full,
+.dmxBillboard .full a {
+	color: #000;
+}
+
+.dmxBillboard .full {
+	background-color: #f1f1f1;
+	-ms-filter: "alpha(Opacity=75)";
+	filter: alpha(opacity=75);
+	-moz-opacity: 0.75;
+	opacity: 0.75;
+}
+
+.dmxBillboard h4.full {
+	text-align: center;
+}
+
+.dmxBillboard p.full {
+	text-align: left;
+}
+
+/*
+.dmxBillboard .layout-left img {
+	position: relative;
+	float: left;
+	clear: left;
+	width: auto;
+	height: 90%;
+	margin: 5px;
+}
+
+.dmxBillboard .layout-right img {
+	position: relative;
+	float: right;
+	clear: right;
+	width: auto;
+	height: 90%;
+	margin: 5px;
+}
+
+.dmxBillboard .layout-top img {
+	position: relative;
+	float: none;
+	clear: both;
+	width: auto;
+	height: 50%;
+	margin: 5px;
+}
+
+.dmxBillboard .layout-full img {
+	position: absolute;
+	float: none;
+	clear: both;
+	width: 100%;
+	height: 100%;
+	margin: 0;
+}
+
+.dmxBillboard .layout-top {
+	text-align: center;
+}
+
+.dmxBillboard .layout-left,
+.dmxBillboard .layout-right,
+.dmxBillboard .layout-full {
+	text-align: left;
+}
+
+.dmxBillboard .layout-top h4,
+.dmxBillboard .layout-full h4 {
+    text-align: center;
+}
+
+.dmxBillboard .layout-left h4,
+.dmxBillboard .layout-right h4 {
+    text-align: left;
+}
+
+.dmxBillboard .layout-full p {
+    position: absolute;
+    bottom: 0;
+}
+
+.dmxBillboard .layout-left p,
+.dmxBillboard .layout-right p,
+.dmxBillboard .layout-top p {
+    position: relative;
+}
+
+.dmxBillboard li.layout-left img {
+	position: relative;
+	float: left;
+	clear: left;
+	width: auto;
+	height: 90%;
+	margin: 5px;
+}
+
+.dmxBillboard li.layout-right img {
+	position: relative;
+	float: right;
+	clear: right;
+	width: auto;
+	height: 90%;
+	margin: 5px;
+}
+
+.dmxBillboard li.layout-top img {
+	position: relative;
+	float: none;
+	clear: both;
+	width: auto;
+	height: 50%;
+	margin: 5px;
+}
+
+.dmxBillboard li.layout-full img {
+	position: absolute;
+	left: 0;
+	float: none;
+	clear: both;
+	width: 100%;
+	height: 100%;
+	margin: 0;
+}
+
+.dmxBillboard li.layout-top {
+	text-align: center;
+}
+
+.dmxBillboard li.layout-left,
+.dmxBillboard li.layout-right,
+.dmxBillboard li.layout-full {
+	text-align: left;
+}
+
+.dmxBillboard li.layout-top h4,
+.dmxBillboard li.layout-full h4 {
+    text-align: center;
+}
+
+.dmxBillboard li.layout-left h4,
+.dmxBillboard li.layout-right h4 {
+    text-align: left;
+}
+
+.dmxBillboard li.layout-full p {
+    position: absolute;
+    bottom: 0;
+}
+
+.dmxBillboard li.layout-left p,
+.dmxBillboard li.layout-right p,
+.dmxBillboard li.layout-top p {
+    position: relative;
+}
+
+*/
+
+.dmxBillboardView h4 {
+	margin: 0;
+	padding: 3px;
+	font-size: 12px;
+}
+
+.dmxBillboardView p {
+	margin: 0;
+	padding: 3px;
+}
+/*
+     FILE ARCHIVED ON 19:57:13 Aug 29, 2018 AND RETRIEVED FROM THE
+     INTERNET ARCHIVE ON 02:39:43 Dec 29, 2026.
+     JAVASCRIPT APPENDED BY WAYBACK MACHINE, COPYRIGHT INTERNET ARCHIVE.
+
+     ALL OTHER CONTENT MAY ALSO BE PROTECTED BY COPYRIGHT (17 U.S.C.
+     SECTION 108(a)(3)).
+*/
+/*
+playback timings (ms):
+  capture_cache.get: 0.499
+  load_resource: 6158.237 (2)
+  Locations.resolve: 129.826 (2)
+  PetaboxLoader3.datanode: 5981.967 (2)
+  revisit.resolve: 5981.488
+*/
